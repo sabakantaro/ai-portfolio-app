@@ -119,7 +119,7 @@ ai-portfolio-app/
 ### Setup Instructions
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ryosukeyano/ai-portfolio-app.git
+git clone https://github.com/sabakantaro/ai-portfolio-app.git
 cd ai-portfolio-app
 
 # 2. Install dependencies and start development server

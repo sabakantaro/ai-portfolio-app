@@ -138,4 +138,4 @@ The application will be available at `http://localhost:3000`
 - **Real-time Sentiment Analysis** - Text sentiment processing
 - **AI Assistant Chat** - Intelligent conversation interface
 - **Code Intelligence** - Coming soon
-```
+```# ai-portfolio-app
